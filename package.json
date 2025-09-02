@@ -2,7 +2,8 @@
 {
   "name": "medical-research-data-sharing-tests",
   "version": "1.0.0",
-  "description": "Run unit tests on this project.",
+  "description": "Smart contracts for secure medical research data sharing with privacy protection and collaboration management",
+  "keywords": ["blockchain", "smart-contracts", "medical-research", "data-sharing", "privacy", "collaboration", "clarity", "stacks"],
   "type": "module",
   "private": true,
   "scripts": {
